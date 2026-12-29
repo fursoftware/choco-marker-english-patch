@@ -4,6 +4,16 @@ An unofficial Japanese-to-English translation patch for *Musapey's Choco Marker*
 
 **This is only a patch. It contains no game disc: you need your own dump of the original.**
 
+## Screenshots
+*The last three are from the final ending.*
+
+<table>
+<tr><td align="center"><img src="screenshots/01-title.png" width="260" alt="Title screen"><br>Title screen</td><td align="center"><img src="screenshots/02-mode-select.png" width="260" alt="Mode select"><br>Mode select</td><td align="center"><img src="screenshots/03-level-select.png" width="260" alt="Level select"><br>Level select</td></tr>
+<tr><td align="center"><img src="screenshots/04-hint.png" width="260" alt="In-game hints"><br>In-game hints</td><td align="center"><img src="screenshots/05-lock-on.png" width="260" alt="LOCK ON label"><br>LOCK ON label</td><td align="center"><img src="screenshots/06-controls.png" width="260" alt="Controls page"><br>Controls page</td></tr>
+<tr><td align="center"><img src="screenshots/07-jam-attack.png" width="260" alt="Jam Attack page"><br>Jam Attack page</td><td align="center"><img src="screenshots/08-story-wrestler.png" width="260" alt="Story: the wrestler"><br>Story: the wrestler</td><td align="center"><img src="screenshots/09-episode-3.png" width="260" alt="Episode title"><br>Episode title</td></tr>
+<tr><td align="center"><img src="screenshots/10-story-woody.png" width="260" alt="Story: Woody"><br>Story: Woody</td><td align="center"><img src="screenshots/11-story-god.png" width="260" alt="Story: God"><br>Story: God</td><td align="center"><img src="screenshots/12-ending.png" width="260" alt="Ending"><br>Ending</td></tr>
+</table>
+
 ## What is translated
 - Menus, level descriptions, hints and memory card messages
 - Story scenes, endings, tutorial and credits
@@ -33,7 +43,6 @@ You need the CUE/BIN dump (3 tracks). Only **Track 3** is patched; keep the `.cu
 Tested in the Flycast emulator. Not tested on a real Dreamcast. Not yet seen in-game:
 - the alternate version of the final episode
 - the last few tutorial messages
-- the redrawn LOCK ON label
 
 ## Credits
 Translation and patching were done with the help of AI (Claude). Redrawn graphics use the fonts Lilita One (SIL Open Font License) and Open Sans (Apache License 2.0).
